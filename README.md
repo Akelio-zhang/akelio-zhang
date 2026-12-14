@@ -31,36 +31,36 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-247%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2018%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 11 hrs 10 mins      ████████████████████░░░░░   80.96 % 
-Other                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
-Java                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-Python                   18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
-Go                       15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
+Markdown                 11 hrs 10 mins      █████████████████████░░░░   83.12 % 
+Other                    38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+Java                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+Python                   18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Go                       15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 30 mins      ███████████████████████░░   90.59 % 
-Antigravity Desktop      53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
-Codex Vscode             24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+VS Code                  12 hrs 8 mins       ███████████████████████░░   90.33 % 
+Antigravity Desktop      53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
+Codex Vscode             24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 52 mins (57.06%)
+⏱ AI Coding Time: 7 hrs 31 mins (55.91%)
 
 ✍️ 2,072 lines written by AI, 318 lines written by hand (86.69% AI-written)
 
-🔤 1,356,045 Input Tokens, 217,477 Output Tokens
+🔤 1,321,431 Input Tokens, 215,511 Output Tokens
 
-💵 $20.53 Estimated AI Cost This Week
+💵 $20.43 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 148 AI Prompts
+🧠 28 AI Sessions, 132 AI Prompts
 
 GPT                      2,072 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -68,13 +68,13 @@ Opus                     0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 86.69% of written lines came from AI
-📝 Concise Prompter — average 47 characters per prompt
+📝 Concise Prompter — average 51 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 15.01% of changed lines were hand-edited
 ```
 
 
- Last Updated on 13/12/2026 13:17:27 UTC
+ Last Updated on 14/12/2026 13:56:28 UTC
 <!--END_SECTION:waka-->
 
 ![visitor badge](https://komarev.com/ghpvc/?username=akelio-zhang&label=PROFILE+VIEWS&style=for-the-badge)
