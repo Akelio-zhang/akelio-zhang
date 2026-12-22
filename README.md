@@ -37,42 +37,42 @@ Here are some ideas to get you started:
 
 ```text
 💬 Programming Languages: 
-Markdown                 1 hr 55 mins        ██████████████░░░░░░░░░░░   57.18 % 
-Java                     23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-Image (png)              17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
-Bash                     14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
-Other                    11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+Markdown                 1 hr 52 mins        ██████████████░░░░░░░░░░░   57.30 % 
+Java                     23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+Image (png)              17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
+Bash                     14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Other                    11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 13 mins       ████████████████████████░   95.52 % 
-Codex Vscode             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
-Neovim                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+VS Code                  3 hrs 7 mins        ████████████████████████░   95.39 % 
+Codex Vscode             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
+Neovim                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 33 mins (46.36%)
+⏱ AI Coding Time: 1 hr 31 mins (46.3%)
 
-✍️ 817 lines written by AI, 88 lines written by hand (90.28% AI-written)
+✍️ 811 lines written by AI, 88 lines written by hand (90.21% AI-written)
 
-🔤 156,515 Input Tokens, 66,710 Output Tokens
+🔤 153,482 Input Tokens, 64,457 Output Tokens
 
-💵 $5.75 Estimated AI Cost This Week
+💵 $5.54 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 39 AI Prompts
+🧠 11 AI Sessions, 36 AI Prompts
 
-GPT                      817 lines           █████████████████████████   100.00 % 
+GPT                      811 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.28% of written lines came from AI
-📝 Concise Prompter — average 43 characters per prompt
+🤖 AI-Driven — 90.21% of written lines came from AI
+📝 Concise Prompter — average 44 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 10.42% of changed lines were hand-edited
+🚀 High AI Trust — 10.49% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 05:27:07 UTC
+ Last Updated on 22/12/2026 06:37:58 UTC
 <!--END_SECTION:waka-->
 
 ![visitor badge](https://komarev.com/ghpvc/?username=akelio-zhang&label=PROFILE+VIEWS&style=for-the-badge)
